@@ -1,0 +1,21 @@
+[Unit]
+Description=Broadcast Service
+Requires=hassio-apparmor.service hassio-supervisor.service
+Wants=network-online.target hassio-apparmor.service hassio-supervisor.service
+After=docker.service network-online.target hassio-apparmor.service hassio-supervisor.service
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+EnvironmentFile=-/etc/default/broadcast
+WorkingDirectory=/srv/huashan/broadcast
+User=root
+Type=idle
+ExecStart=/usr/bin/python3 /srv/huashan/broadcast/app.py -c $CFGFILE -l $LOGFILE
+Restart=always
+RestartSec=10s
+StartLimitInterval=0
+
+
+[Install]
+WantedBy=multi-user.target

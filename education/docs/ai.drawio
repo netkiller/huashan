@@ -1,0 +1,353 @@
+<mxfile host="65bd71144e">
+    <diagram id="_M0GcnovPkh6jTvxnHqV" name="第 1 页">
+        <mxGraphModel dx="1519" dy="567" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="触屏交互（最终功能，不包含在 Demo 版本中）" style="swimlane;startSize=20;horizontal=1;childLayout=treeLayout;horizontalTree=0;resizable=0;containerType=tree;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="480" width="1744" height="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="点击主屏" style="whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="2" vertex="1">
+                    <mxGeometry x="822.2" y="40" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="点赞" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="2" vertex="1">
+                    <mxGeometry x="20" y="130" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;" parent="2" source="3" target="4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="制作电子绘本" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="294.4" y="130" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;" parent="2" source="3" target="6" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="33" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;" parent="2" source="3" target="34" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" value="裸眼3D电子相册" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="2" vertex="1">
+                    <mxGeometry x="798.4" y="130" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="35" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="2" source="34" target="36" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-6151.5" y="420" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="36" value="历史记录" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="2" vertex="1">
+                    <mxGeometry x="658.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="37" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="2" source="34" target="38" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-6151.5" y="420" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="38" value="照片删除" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="2" vertex="1">
+                    <mxGeometry x="798.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="39" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" source="6" target="40" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-6033.5" y="440" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="40" value="制作电子绘本" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="126.39999999999998" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="41" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" source="6" target="42" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-6033.5" y="440" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="90" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;fontSize=18;" parent="2" source="42" target="84" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="42" value="制作视频绘本" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="266.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="43" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" source="6" target="44" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-5795.5" y="440" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="44" value="制作纸质绘本" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="462.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="45" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" source="44" target="46" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-5543.5" y="530" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="46" value="印刷厂" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="392.4" y="310" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="47" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;" parent="2" source="3" target="48" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" value="社交功能" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="2" vertex="1">
+                    <mxGeometry x="1148.4" y="130" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="49" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="2" source="48" target="50" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-5045.5" y="420" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="50" value="添加好友" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="2" vertex="1">
+                    <mxGeometry x="1078.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="51" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="2" source="34" target="52" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-5045.5" y="420" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="52" value="共享设置" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="2" vertex="1">
+                    <mxGeometry x="938.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="55" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;" parent="2" source="3" target="56" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="56" value="手伴制作" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="2" vertex="1">
+                    <mxGeometry x="1428.4" y="130" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="57" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="2" source="48" target="58" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-3484.5" y="420" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="58" value="朋友互动" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="2" vertex="1">
+                    <mxGeometry x="1218.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="62" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="2" source="56" target="63" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-2875.5" y="420" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="63" value="3D打印" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="2" vertex="1">
+                    <mxGeometry x="1358.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="64" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="2" source="56" target="65" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-2875.5" y="420" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="65" value="公仔制作" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="2" vertex="1">
+                    <mxGeometry x="1498.4" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="68" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;" parent="2" source="3" target="69" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="69" value="讲故事" style="whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="2" vertex="1">
+                    <mxGeometry x="1624.4" y="130" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="76" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" source="40" target="77" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-2042.4999999999998" y="610" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="77" value="分享" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="126.39999999999998" y="310" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="81" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" source="77" target="82" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-2182.5" y="700" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="82" value="朋友圈晒娃" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="196.39999999999998" y="400" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="83" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" source="77" target="84" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-2182.5" y="700" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="84" value="抖音" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="56.39999999999998" y="400" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="87" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" source="44" target="88" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-1265.5" y="610" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="88" value="绘本销售" style="whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" parent="2" vertex="1">
+                    <mxGeometry x="532.4" y="310" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="93" value="绘本属于 UGC（用户创作内容）&lt;br&gt;并且 AI 创作无版权问题，制作精良的绘本可以上市销售" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeWidth=2;fontSize=12;" parent="2" vertex="1">
+                    <mxGeometry x="320" y="380" width="320" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="94" value="AI 生成的形象，对接到第三方平台，可是实现订制3D打印，制作属于自己的公仔玩具，同样这些产品可以在平台上销售" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeWidth=2;fontSize=12;" parent="2" vertex="1">
+                    <mxGeometry x="1360" y="280" width="240" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="71" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;" parent="1" source="12" target="70" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="语音智能交互" style="swimlane;html=1;startSize=20;horizontal=0;childLayout=flowLayout;flowOrientation=west;resizable=0;interRankCellSpacing=50;containerType=tree;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+                    <mxGeometry x="580" y="240" width="900" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="小虎小虎" style="whiteSpace=wrap;html=1;fillColor=#b0e3e6;strokeColor=#0e8088;" parent="12" vertex="1">
+                    <mxGeometry x="40" y="55" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" value="给我画一张小猫捉蝴蝶" style="whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" parent="12" vertex="1">
+                    <mxGeometry x="190" y="20" width="140" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" value="" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;noEdgeStyle=1;orthogonal=1;" parent="12" source="13" target="14" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="152" y="67.5"/>
+                            <mxPoint x="178" y="40"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="16" value="画一幅奥特曼大战哥斯拉" style="whiteSpace=wrap;html=1;fillColor=#b1ddf0;strokeColor=#10739e;" parent="12" vertex="1">
+                    <mxGeometry x="192.5" y="90" width="135" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="17" value="" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;noEdgeStyle=1;orthogonal=1;" parent="12" source="13" target="16" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="152" y="82.5"/>
+                            <mxPoint x="178" y="110"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="18" value="请稍等" style="whiteSpace=wrap;html=1;fillColor=#d0cee2;strokeColor=#56517e;" parent="12" vertex="1">
+                    <mxGeometry x="380" y="55" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;noEdgeStyle=1;orthogonal=1;" parent="12" source="14" target="18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="342" y="40"/>
+                            <mxPoint x="368" y="67.5"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="20" value="" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;noEdgeStyle=1;orthogonal=1;" parent="12" source="16" target="18" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="342" y="110"/>
+                            <mxPoint x="368" y="82.5"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="31" value="" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;noEdgeStyle=1;orthogonal=1;" parent="12" source="18" target="32" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="492" y="67.5"/>
+                            <mxPoint x="518" y="40"/>
+                        </Array>
+                        <mxPoint x="2290" y="886" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="32" value="画完了，你太有想象力了/你真是天才，你还可以创作想象力更更富的画作。" style="whiteSpace=wrap;html=1;fillColor=#bac8d3;strokeColor=#23445d;" parent="12" vertex="1">
+                    <mxGeometry x="530" y="20" width="350" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="101" value="" style="html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;noEdgeStyle=1;orthogonal=1;" parent="12" source="18" target="102" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="492" y="82.5"/>
+                            <mxPoint x="518" y="110"/>
+                        </Array>
+                        <mxPoint x="1430" y="540" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="102" value="AI 人工智能对孩子的作品点评" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="12" vertex="1">
+                    <mxGeometry x="576.25" y="90" width="257.5" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;" parent="1" source="21" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="580" y="321" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="59" style="edgeStyle=orthogonalEdgeStyle;curved=1;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="21" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" value="系统启动" style="swimlane;startSize=20;horizontal=0;childLayout=treeLayout;horizontalTree=1;resizable=0;containerType=tree;fontSize=12;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="240" width="460" height="162" as="geometry"/>
+                </mxCell>
+                <mxCell id="29" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" parent="21" source="22" target="25" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" value="欢迎词" style="whiteSpace=wrap;html=1;fillColor=#fad7ac;strokeColor=#b46504;" parent="21" vertex="1">
+                    <mxGeometry x="40" y="60" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" value="你好小朋友，我叫小虎，我是人工智能陪伴机器人，我能跟你一起画画，写故事，制作自己的绘本。" style="whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;" parent="21" vertex="1">
+                    <mxGeometry x="190" y="20" width="250" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="24" value="" style="edgeStyle=elbowEdgeStyle;elbow=vertical;html=1;rounded=1;curved=0;sourcePerimeterSpacing=0;targetPerimeterSpacing=0;startSize=6;endSize=6;" parent="21" source="22" target="23" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" value="跟我对话前，请说小虎小虎" style="whiteSpace=wrap;html=1;fillColor=#fad9d5;strokeColor=#ae4132;" parent="21" vertex="1">
+                    <mxGeometry x="190" y="101.5" width="190" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="67" value="&lt;h1 style=&quot;font-size: 33px;&quot;&gt;&lt;span style=&quot;color: rgb(18, 18, 18); font-family: -apple-system, system-ui, &amp;quot;Helvetica Neue&amp;quot;, &amp;quot;PingFang SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, &amp;quot;Source Han Sans SC&amp;quot;, &amp;quot;Noto Sans CJK SC&amp;quot;, &amp;quot;WenQuanYi Micro Hei&amp;quot;, sans-serif; font-size: 35px; font-weight: 400; caret-color: rgb(18, 18, 18);&quot;&gt;智语灵犀&lt;/span&gt;&lt;br&gt;&lt;/h1&gt;&lt;p style=&quot;font-size: 33px;&quot;&gt;儿童人工智能陪伴机器人&lt;/p&gt;" style="text;html=1;strokeColor=none;fillColor=none;spacing=5;spacingTop=-16;whiteSpace=wrap;overflow=hidden;rounded=0;fontSize=33;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="40" width="1110" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="70" value="终端设备" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="1520" y="240" width="286" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="73" value="&lt;span style=&quot;font-weight: 700; background-color: rgb(255, 255, 255);&quot;&gt;裸眼3D屏&lt;br&gt;&lt;/span&gt;2D 转 3D" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="70" vertex="1">
+                    <mxGeometry x="68" y="20" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="116" value="&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;&lt;b&gt;电子墨水屏&lt;/b&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;" parent="70" vertex="1">
+                    <mxGeometry x="68" y="80" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="74" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;flipH=1;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;fontSize=12;direction=south;strokeWidth=2;strokeColor=#FF3333;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="210" width="1740" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="75" value="Demo 产品功能" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="180" width="130" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="103" value="儿童个人IP打造" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="990" width="1010" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="104" value="电子绘本" style="rounded=1;whiteSpace=wrap;html=1;" parent="103" vertex="1">
+                    <mxGeometry x="36" y="60" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="105" value="ISBN 国际出版号" style="rounded=1;whiteSpace=wrap;html=1;" parent="103" vertex="1">
+                    <mxGeometry x="196.39999999999998" y="60" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="106" value="纸质绘本" style="rounded=1;whiteSpace=wrap;html=1;" parent="103" vertex="1">
+                    <mxGeometry x="360" y="60" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="107" value="纸质绘本&lt;br&gt;捐赠给图书馆" style="rounded=1;whiteSpace=wrap;html=1;" parent="103" vertex="1">
+                    <mxGeometry x="520" y="60" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="111" value="绘本收益" style="rounded=1;whiteSpace=wrap;html=1;" parent="103" vertex="1">
+                    <mxGeometry x="670" y="60" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="108" value="家长管理" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1128" y="990" width="322" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="110" value="设备管理&lt;br&gt;禁用｜启用" style="rounded=1;whiteSpace=wrap;html=1;" parent="108" vertex="1">
+                    <mxGeometry x="20" y="60" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="109" value="时间段管理" style="rounded=1;whiteSpace=wrap;html=1;" parent="108" vertex="1">
+                    <mxGeometry x="165.75" y="60" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="112" value="活动管理" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="1240" width="670" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="113" value="绘本上架｜促销" style="rounded=1;whiteSpace=wrap;html=1;" parent="112" vertex="1">
+                    <mxGeometry x="30" y="60" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="114" value="创作活动&lt;br&gt;召集会员，参与活动" style="rounded=1;whiteSpace=wrap;html=1;" parent="112" vertex="1">
+                    <mxGeometry x="190" y="60" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="115" value="活动策划" style="rounded=1;whiteSpace=wrap;html=1;" parent="112" vertex="1">
+                    <mxGeometry x="350" y="60" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="117" value="市场分析" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="800" y="1240" width="670" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="118" value="儿童画像" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="117">
+                    <mxGeometry x="30" y="60" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="119" value="兴趣分析" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="117">
+                    <mxGeometry x="190" y="60" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="120" value="情感心里分析" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="117">
+                    <mxGeometry x="350" y="60" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="122" value="AI 教学" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="1480" y="1010" width="120" height="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

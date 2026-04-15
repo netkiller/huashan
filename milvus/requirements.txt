@@ -1,0 +1,15 @@
+uvicorn
+fastapi
+python-multipart
+pymilvus
+torch
+transformers
+pandas
+requests
+redis
+openai
+# pydantic
+# towhee
+paho-mqtt
+fastapi-cache2[redis]
+cn2an

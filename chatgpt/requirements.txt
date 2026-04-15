@@ -1,0 +1,7 @@
+uvicorn
+fastapi
+redis
+openai
+sse-starlette
+asyncio
+paho-mqtt

@@ -1,0 +1,5 @@
+geopy
+gpsdclient
+paho-mqtt
+requests
+keyboard

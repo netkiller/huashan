@@ -1,0 +1,69 @@
+<mxfile host="65bd71144e">
+    <diagram id="TQrc3iNRPXuzXXGa-jn6" name="第 1 页">
+        <mxGraphModel dx="1146" dy="723" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="7" value="酒店" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="320" width="600" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="主题客房" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="7">
+                    <mxGeometry x="40" y="40" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="主题客房" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="7">
+                    <mxGeometry x="200" y="40" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="主题客房" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="7">
+                    <mxGeometry x="360" y="40" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="客房服务" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="7">
+                    <mxGeometry x="520" y="40" width="30" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" value="平台" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="80" width="600" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="房源管理" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="14">
+                    <mxGeometry x="40" y="20" width="180" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="房源管理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="11">
+                    <mxGeometry x="20" y="40" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;社区合伙人&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="14">
+                    <mxGeometry x="240" y="20" width="170" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="社区合伙人" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+                    <mxGeometry x="20" y="40" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" value="裂变" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+                    <mxGeometry x="20" y="100" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="用户" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="560" width="600" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="17" value="房源管理" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="16">
+                    <mxGeometry x="80" y="20" width="180" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="房源管理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="17">
+                    <mxGeometry x="20" y="40" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;社区合伙人&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="16">
+                    <mxGeometry x="310" y="20" width="170" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="社区合伙人" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="19">
+                    <mxGeometry x="20" y="40" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" value="裂变" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="19">
+                    <mxGeometry x="20" y="100" width="120" height="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="-pRJBw6Em320zd2QDpTx" name="第 2 页">
+        <mxGraphModel dx="1146" dy="723" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

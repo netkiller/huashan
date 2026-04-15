@@ -1,0 +1,7 @@
+#!/bin/bash
+
+mkdir -p /opt/log
+cp /var/log/huashan/{broadcast,telpher,homeassistant}.log /opt/log/
+rm -rf /var/log/huashan/{broadcast,telpher,homeassistant}.log
+
+exit 0

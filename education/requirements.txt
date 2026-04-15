@@ -1,0 +1,12 @@
+uvicorn
+fastapi
+fastapi-cache2[redis]
+redis
+paho-mqtt
+python-multipart
+pymysql
+sqlalchemy
+cryptography
+pillow
+httpx[http2]
+qrcode

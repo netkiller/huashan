@@ -1,0 +1,20 @@
+[Unit]
+Description=Milvus vector search service
+Requires=docker.service
+Wants=network-online.target 
+After=docker.service network-online.target 
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+EnvironmentFile=-/etc/default/vector
+WorkingDirectory=/srv/huashan/milvus
+User=root
+Type=idle
+ExecStart=/bin/bash -c "ENV=$LOGFILE; /usr/bin/python /srv/huashan/milvus/app.py"
+Restart=always
+RestartSec=10s
+StartLimitInterval=0
+
+[Install]
+WantedBy=multi-user.target

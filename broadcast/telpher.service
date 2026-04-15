@@ -1,0 +1,21 @@
+[Unit]
+Description=Telpher broadcast Service
+Requires=hassio-apparmor.service hassio-supervisor.service
+Wants=network-online.target hassio-apparmor.service hassio-supervisor.service
+After=docker.service network-online.target hassio-apparmor.service hassio-supervisor.service
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+EnvironmentFile=-/etc/default/telpher
+WorkingDirectory=/srv/huashan/broadcast
+User=root
+Type=idle
+ExecStart=/usr/bin/python3 /srv/huashan/broadcast/telpher.py -c $CFGFILE -l $LOGFILE
+Restart=always
+RestartSec=10s
+StartLimitInterval=0
+#Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
